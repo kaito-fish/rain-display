@@ -92,7 +92,7 @@ bool fetchWeather() {
     } else if (strcmp(type, "forecast") == 0 && strlen(date) >= 12) {
       // オーバーバッファリードを防ぐため、dateの長さをチェックしてからアクセス
       char buf[20];
-      snprintf(buf, sizeof(buf), " %c%c:%c%c → %.1f", date[8], date[9], date[10], date[11], rain);
+      snprintf(buf, sizeof(buf), " %c%c:%c%c → %.1fmm/h", date[8], date[9], date[10], date[11], rain);
       forecast += buf;
     }
   }
